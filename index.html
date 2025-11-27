@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>American Appliance Repair LLC</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { line-height: 1.6; color: #333; }
+    header { background: #007bff; color: #fff; padding: 15px 0; position: sticky; top: 0; z-index: 1000; }
+    .container { width: 90%; max-width: 1200px; margin: auto; }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li { position: relative; }
+    nav a { color: #fff; text-decoration: none; font-weight: 500; }
+    nav ul li:hover > ul { display: block; }
+    nav ul ul { display: none; position: absolute; top: 30px; left: 0; background: #0056b3; padding: 10px 0; border-radius: 5px; }
+    nav ul ul li { padding: 5px 15px; }
+    nav ul ul li a { color: #fff; }
+    .hero { background: url('https://via.placeholder.com/1920x600') center/cover no-repeat; height: 600px; display: flex; justify-content: center; align-items: center; color: #fff; text-align: center; flex-direction: column; }
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero button { padding: 12px 30px; font-size: 1rem; background: #28a745; border: none; color: #fff; cursor: pointer; border-radius: 5px; }
+    section { padding: 60px 0; }
+    h2 { text-align: center; margin-bottom: 40px; color: #007bff; }
+    .services-grid, .portfolio-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .service-card, .portfolio-card { background: #f9f9f9; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
+    .service-card:hover, .portfolio-card:hover { transform: translateY(-10px); box-shadow: 0 6px 12px rgba(0,0,0,0.2); }
+    .service-card h3, .portfolio-card h3 { margin-bottom: 15px; color: #007bff; }
+    .contact-form { max-width: 600px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+    .contact-form input, .contact-form textarea { padding: 12px; border-radius: 5px; border: 1px solid #ccc; width: 100%; }
+    .contact-form button { padding: 12px; border: none; border-radius: 5px; background: #007bff; color: #fff; cursor: pointer; font-size: 1rem; }
+    iframe { width: 100%; height: 400px; border: 0; border-radius: 8px; }
+    footer { background: #333; color: #fff; text-align: center; padding: 20px 0; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <a href="#" style="font-size:1.5rem; font-weight:bold;">American Appliance Repair LLC</a>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#hvac">HVAC</a></li>
+                <li>
+                    <a href="#">Services ▾</a>
+                    <ul>
+                        <li><a href="#washers">Washers/Dryers</a></li>
+                        <li><a href="#garbage">Garbage Disposals</a></li>
+                        <li><a href="#fridge">Refrigerator/Freezers</a></li>
+                        <li><a href="#microwave">Microwaves</a></li>
+                        <li><a href="#dishwasher">Dishwashers</a></li>
+                    </ul>
+                </li>
+                <li><a href="#portfolio">Our Portfolio</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+    <h1>Fast, Reliable HVAC & Appliance Repair</h1>
+    <p>24/7 Service | Certified Technicians | Satisfaction Guaranteed</p>
+    <button>Book Now</button>
+</section>
+
+<!-- About Us -->
+<section id="about">
+    <div class="container">
+        <h2>About Us</h2>
+        <p style="text-align:center; max-width:800px; margin:auto;">American Appliance Repair LLC has been serving Dallas with professional HVAC and appliance repair services for over 10 years. Our certified technicians are committed to fast, reliable service and 100% customer satisfaction.</p>
+    </div>
+</section>
+
+<!-- HVAC Section -->
+<section id="hvac">
+    <div class="container">
+        <h2>HVAC Services</h2>
+        <p style="text-align:center; max-width:800px; margin:auto;">We offer comprehensive HVAC services including installation, maintenance, and emergency repair. Your comfort is our priority.</p>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card" id="washers">
+                <h3>Washers / Dryers</h3>
+                <p>Expert repair and maintenance for all types of washers and dryers.</p>
+            </div>
+            <div class="service-card" id="garbage">
+                <h3>Garbage Disposals</h3>
+                <p>Fast and efficient repair or installation of garbage disposal units.</p>
+            </div>
+            <div class="service-card" id="fridge">
+                <h3>Refrigerator / Freezers</h3>
+                <p>Keep your fridge and freezer running perfectly with our services.</p>
+            </div>
+            <div class="service-card" id="microwave">
+                <h3>Microwaves</h3>
+                <p>Repair of all microwave types and brands.</p>
+            </div>
+            <div class="service-card" id="dishwasher">
+                <h3>Dishwashers</h3>
+                <p>Dishwasher repairs, installations, and routine maintenance.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+    <div class="container">
+        <h2>Our Portfolio</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-card"><h3>Project 1</h3><p>Installed new HVAC system for commercial client.</p></div>
+            <div class="portfolio-card"><h3>Project 2</h3><p>Repaired multiple appliances in residential home.</p></div>
+            <div class="portfolio-card"><h3>Project 3</h3><p>Emergency appliance repair within 24 hours.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Phone Number" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <br><br>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3346.097850898584!2d-96.7970!3d32.7767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e99bcdabc1234%3A0x123456789abcdef0!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus" 
+            allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 American Appliance Repair LLC | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
